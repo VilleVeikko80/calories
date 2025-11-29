@@ -14,3 +14,24 @@ Käyttäjä syöttää painonsa, valitsee sukupuolen, valitsee aktiivisuustason 
 - Tilan nostaminen ylemmälle tasolle (state hoisting)
 
 ---
+
+## 🧩 Käytetyt UI-komponentit
+
+| Komponentti | Kuvaus |
+|------------|--------|
+| **OutlinedTextField** | Painon syöttäminen |
+| **RadioButton** | Sukupuolen valinta |
+| **DropdownMenu** | Aktiviteettitason valinta |
+| **Column / Row** | Layout-rakennus |
+| **remember / mutableStateOf** | Tilanhallinta |
+| **State hoisting** | Ylemmän tason tilanhallinta |
+
+---
+
+## 🖼 Kuvakaappaukset
+
+<p align=left">
+    <img src="./screenshots/calories_mainview.jpg" width="300" />
+    <img src="./screenshots/calories_intensiteetti.jpg" width="300" />
+    <img src="./screenshots/calories_result.jpg" width="300" />
+</p>
