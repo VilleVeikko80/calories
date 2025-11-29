@@ -19,6 +19,5 @@ fun Caluculation(male: Boolean, weight: Int, intensity: Float, setResult: (Int) 
         modifier = Modifier.fillMaxWidth()
     ) {
         Text(text = "Laske")
-
     }
 }
